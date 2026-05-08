@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mimo-code-reviewer"
+version = "0.1.0"
+description = "Multi-agent code review system powered by MIMO API"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+code-reviewer = "code_reviewer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
